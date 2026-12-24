@@ -41,7 +41,7 @@ count=$(ls "$view" 2>/dev/null | wc -l | tr -d ' ')
 check "it lists things nearby ($count)" test "$count" -ge 10
 first=$(ls "$view" | grep -v 'Fetching relations' | head -n1)
 check "the placeholder of the fetch is gone" test ! -e "$view/Fetching relations…"
-check "the provenance is the Overpass API" is "$(attr prov:wasAttributedTo "$view/$first")" https://wiki.openstreetmap.org/wiki/Overpass_API
+check "the origin is the Overpass API" is "$(attr pav:importedFrom "$view/$first")" https://wiki.openstreetmap.org/wiki/Overpass_API
 # (the label says what it is: the kind of the thing, else its name; the distance is a number in metres)
 check "the label says what it is, not the name of the relation" test -n "$(attr SEN:REL:Label "$view/$first")" -a "$(attr SEN:REL:Label "$view/$first")" != nearby
 check "the distance is a number of metres" test "$(attr SEN:REL:Distance "$view/$first")" -ge 0

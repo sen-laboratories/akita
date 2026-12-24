@@ -58,7 +58,7 @@ check "the folder of the relation 'within' is made" test -n "$view" -a -d "$view
 check "it has Big" test -f "$view/Big"
 check "Kind is the name in words" is "$(attr SEN:REL:Kind "$view/Big")" "non-tangential proper part"
 check "the RCC-8 code is NTPP" is "$(attr SEN:REL:Rcc8 "$view/Big")" NTPP
-check "the provenance is the navigator" is "$(attr prov:wasAttributedTo "$view/Big")" application/x-vnd.sen-plugin.sen-labs.spatial-navigator
+check "the provenance is the navigator" is "$(attr pav:importedBy "$view/Big")" application/x-vnd.sen-plugin.sen-labs.spatial-navigator
 check "the label is the direction" is "$(attr SEN:REL:Label "$view/Big")" within
 check "the file knows its target" test -n "$(attr SEN:REL:TRG "$view/Big")"
 check "the file of the relation carries the thumbnail of its target" test "$(attr Media:Thumbnail "$view/Big" | wc -c)" -gt 0
