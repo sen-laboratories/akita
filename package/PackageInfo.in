@@ -1,16 +1,15 @@
 name			akita
 version			@VERSION@
 architecture	@ARCH@
-summary			"The Tracker of SEN, a file manager that shows the relations of files"
-description		"Akita is Tracker, the file manager of Haiku, extended with what SEN (Semantic
-Extensions Native) adds: relations between files. Drag a file onto another
-with the Command key held to relate them, open the files that a file is related
-to, see the contents of a PDF or a source file as a tree, and work with
-classifications and contexts. It looks and works like Tracker, and uses
-the SEN server (package sen_core) for the relations. The command akita switches
-between Akita and the stock Tracker; the package makes Akita start in the place
-of Tracker at the next login (a file for the launch daemon, which the Settings of
-SEN or \"akita disable\" can undo)."
+summary			"SEN's enhanced Tracker file manager with built-in relation support"
+description		"Akita extends Haiku's Tracker with native SEN (Semantic Extensions Native)
+integration. Hold the SEN key and drag one file onto another to relate them,
+browse related items, explore PDF or source-code structure as a tree, and
+manage contexts and classifications right from the desktop.
+
+Uses the SEN server (sen_core) for relations and looks and feels like
+Tracker. Installing this package enables Akita at your next login; switch
+anytime via SEN Settings or \"akita disable\"."
 packager		"Gregor B. Rosenauer <semantic.extensions@gmail.com>"
 vendor			"SEN Labs e.U."
 copyrights		{
